@@ -1,0 +1,3 @@
+# filepath: c:\Users\Acer\medical_robot_project\medical-assistant-robot-1\config\settings.py
+# Basic settings file (expand as needed)
+DB_NAME = "medical_robot.db"

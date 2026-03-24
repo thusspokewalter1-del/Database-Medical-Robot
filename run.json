@@ -1,0 +1,13 @@
+// filepath: c:\Users\Acer\medical_robot_project\medical-assistant-robot-1\.vscode\launch.json
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Run Robot System",
+      "type": "python",
+      "request": "launch",
+      "program": "${workspaceFolder}/app/main.py",
+      "console": "integratedTerminal"
+    }
+  ]
+}
